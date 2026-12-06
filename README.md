@@ -1,6 +1,9 @@
 # QueueLess – Campus Canteen Management System
 
-A full-stack campus canteen ordering and management application. The frontend is based on the files supplied for this project and keeps the original green theme and dashboard layout.
+Internship Task 4: Complete Deployed Application
+Project: Queueless Campus Canteen Management System
+
+A full-stack canteen ordering application with a student ordering interface, staff order-management dashboard, REST API, and PostgreSQL database. The project is prepared to run locally and to be deployed as one web service with a hosted PostgreSQL database.
 
 ## Technology stack
 
@@ -219,3 +222,8 @@ This package is a working academic/demo foundation, not a hardened public paymen
 - **Vercel build/function error:** verify Node.js runtime compatibility, that `api/index.js` and `database/schema.sql` are committed, and that the project root is correct.
 
 For step-by-step instructions, see the files in `docs/`.
+
+Internship
+--------------------------------------------------------
+Organization: SWYNEX Technologies
+Task: Task 4 – SWYNEX Complete Deployed Application
